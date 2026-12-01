@@ -1,0 +1,41 @@
+% !TeX program = pdflatex
+
+\documentclass[10pt,aspectratio=169,table,x11names,dvipsnames]{beamer}
+
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+
+\input{config.tex}
+\input{constants.tex}
+
+\usepackage{style/beamerthemeipvs}
+\input{style/compat.tex}
+
+% title slide picture and department logo (template options)
+\setTitlepic{true}
+\pgfdeclareimage[width=12cm]{titlepicture}{figures/final_state_synthetic_galaxies_cropped.png}
+
+\cclicense{by-nc-sa}
+
+\institute[IPVS, SC]{Institute for Parallel and Distributed Systems}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.pathmorphing,calc,shadows}
+
+\title{Programming\\ Project\\ Galaxy-Crash}
+%\author[Van Craen, Breyer, Prof. Pflüger]{Alexander Van Craen,\\Marcel Breyer,\\Prof. Dr. Dirk Pflüger}
+\author[Thüring, Bantel, Van Craen, Prof. Pflüger]{Tim Thüring,\\ Linus Bantel,\\Dr. Alexander Van Craen,\\Prof. Dr. Dirk Pflüger}
+\date{\semester}
+
+
+
+\begin{document}
+
+
+  \titleslide
+
+  \input{content/slides.tex}
+
+
+
+\end{document}
