@@ -12,6 +12,7 @@ jobs:
           root_file: main.tex
           latexmk_shell_escape: true
       - name: Upload PDF file
+        if: github.ref == 'refs/heads/main'
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

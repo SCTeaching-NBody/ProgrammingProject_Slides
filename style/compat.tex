@@ -1,0 +1,106 @@
+% Compatibility layer between the slide content of this repository and the
+% IPVS beamer template (style/beamerthemeipvs.sty) by Prof. Dr. Dirk Pfl\"uger.
+% The template files in style/ and logos/ are unmodified copies; everything that
+% is specific to these slides lives in this file.
+
+% packages formerly loaded by the old uniS theme and used by the content
+\usepackage{csquotes}
+\usepackage{appendixnumberbeamer}
+\usepackage{etoolbox}
+\usepackage{qrcode}
+\usepackage{xifthen}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\usepackage{makecell}
+\usepackage{xspace}
+\usepackage[xspace]{ellipsis}
+\usepackage{fixmath}
+\usepackage[stretch=10]{microtype}
+
+% the content was written for these colour names
+\colorlet{uniSblue}{CD02}
+\colorlet{uniSlightblue}{CD03}
+\colorlet{uniSgray}{CD01}
+\definecolor{uniSred}{RGB}{230,0,50}
+\definecolor{uniSgreen}{RGB}{0,200,50}
+\setbeamercolor{alerted text}{fg=uniSred}
+\setbeamercolor{structure}{fg=CD02}
+
+% layout settings the content relies on
+\usefonttheme[onlymath]{serif}
+\setbeamersize{text margin left=1cm}
+\setbeamersize{text margin right=1cm}
+\setbeamertemplate{itemize/enumerate body begin}{\footnotesize}
+\setbeamertemplate{itemize/enumerate subbody begin}{\footnotesize}
+\setbeamerfont{block title}{size=\small}
+
+% The template resets the frame background before every frame, which removes
+% the section/bonus-material background images set via \usebackgroundtemplate.
+% Keep the template's default background, but honour a (locally) set image.
+\def\nbodybg{}
+\expandafter\let\csname beamer@@tmpop@background canvas@bgdefault\endcsname\relax
+\defbeamertemplate*{background canvas}{bgdefault}
+{%
+  \ifbeamercolorempty[bg]{background canvas}{}{\rlap{\color{bg}\vrule width\paperwidth height\paperheight}}%
+  \nbodybg
+}
+% (beamer's compatibility layer defines \usebackgroundtemplate at begin of document)
+\AtBeginDocument{\renewcommand{\usebackgroundtemplate}[1]{\def\nbodybg{#1}}}
+
+% frame title: as in the template, but with a right margin so that long titles wrap
+\setbeamertemplate{frametitle}{%
+	\nointerlineskip
+	\begin{beamercolorbox}[leftskip=2ex, ht=2em,wd=\paperwidth]{frametitle}
+		\parbox[t]{\dimexpr\paperwidth-4ex\relax}{\raggedright\hyphenpenalty=10000 \exhyphenpenalty=10000 \bfseries\Large\textcolor{CD02}{\insertframetitle}\strut}
+	\end{beamercolorbox}
+}
+
+% title page: copy of the template's "ipvstitle22" page with these deviations
+% (the template page only has room for one short author line):
+%  - larger light-blue circle with all authors (one per line)
+%  - IPVS and SC logos next to the university logo instead of the
+%    department logo on top of the title picture
+\makeatletter
+\defbeamertemplate*{title page}{ipvstitle-nbody}[1][]
+{
+\begin{tikzpicture}[remember picture,overlay]
+	\ifthenelse{\equal{\insertTitlepic}{true}}{
+		% picture flush with the left and bottom page edge (no inner sep)
+		\node[anchor=south west, inner sep=0pt] at (-1.05,-9.05) {\pgfuseimage{titlepicture}};
+	}{
+		\node[rectangle, minimum width=35cm, minimum height = 7cm, fill=CD01!20!] at (-1,-5.5) {};
+	}
+	% white bar below the logos, drawn after the (enlarged) title picture
+	\node[rectangle, minimum width=35cm, minimum height = 4.4cm, fill=white] at (-1,0) {};
+	\node[anchor=east,minimum size=8.5cm,circle, fill=CD01] at (17,-5.5) {};
+	\node at (12,-4.5) {\parbox{5.3cm}{\flushleft \Large\color{CD00} {\bf\inserttitle}\ifthenelse{\equal{\insertsubtitle}{}}{}{\\ \vspace{5pt}\large \insertsubtitle}\ifthenelse{\equal{\insertdate}{}}{~}{\\ \vspace{5pt}\large \insertdate}}};
+	\node[anchor=east, minimum size=3cm, circle, fill=CD03] at (10.5,-7.55) {\parbox{2.85cm}{\centering\color{CD00}\fontsize{6}{7}\selectfont\bfseries\titleauthors}};
+	\node[anchor=north west, align=left] at (-0.5,0) {\unilogo{5cm}};
+	\node[anchor=north west, inner sep=0pt] at (5,-0.35) {\href{https://www.ipvs.uni-stuttgart.de/}{\includegraphics[height=1.1cm]{.logos/ipvslogo_rund_blau_dunkel.pdf}}};
+	\node[anchor=north west, inner sep=0pt] at (6.4,-0.35) {\href{https://www.ipvs.uni-stuttgart.de/departments/sc/}{\includegraphics[height=1.1cm]{.logos/logo_scientific_comp.pdf}}};
+\end{tikzpicture}
+}
+\newcommand{\titleauthors}{\insertauthor}
+\makeatother
+
+% title slide: template title page plus the CC license badge
+\makeatletter
+\define@choicekey*{cclic}{version}[\val]{4.0, 3.0, 2.5, 2.0, 1.0}{\edef\cclic@version{\val}}
+\newcommand{\cclicense}[2][]{%
+	\setkeys{cclic}{version=4.0, #1}%
+	\xdef\cclic@type{#2}%
+	\xdef\@cclic@url{https://creativecommons.org/licenses/#2/\cclic@version/deed.en}%
+	\xdef\@cclic@image{.license/#2.eur.png}%
+	\IfFileExists{\@cclic@image}{}{\PackageError{CC License}{Illegal Creative Commons License Type '#2'!}{}}%
+}
+\newcommand{\titleslide}{%
+	\begin{frame}[plain,t]
+		\titlepage
+		\ifdef{\@cclic@image}{%
+			\begin{tikzpicture}[remember picture,overlay]
+				\node[inner sep=0pt, anchor=south east] at ([xshift=-0.2cm,yshift=0.2cm]current page.south east) {\href{\@cclic@url}{\includegraphics[width=1.75cm]{\@cclic@image}}};
+			\end{tikzpicture}%
+		}{}%
+	\end{frame}%
+}
+\makeatother
