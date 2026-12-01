@@ -2,14 +2,22 @@
 \begin{frame}[c]{Who are we?}
     \setfontsize{9}
     \begin{columns}[c]
-  %   	\begin{column}{0.3\textwidth}
-		% 	\centering
-		% 	\begin{tikzpicture}
-		% 		\node[circle, minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/AlexanderVanCraen}};}] {};
-		% 	\end{tikzpicture} \\
-		% 	\textbf{Alexander Van Craen} \\[.4em]
-		% 	\href{mailto:Alexander.Van-Craen@ipvs.uni-stuttgart.de}{Alexander.Van-Craen@ipvs.uni-stuttgart.de}
-		% \end{column}
+        \begin{column}{0.25\textwidth}
+    		\centering
+			\begin{tikzpicture}
+				\node[circle,minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2.5cm]{figures/speaker/TimThuering.jpg}};}] {};
+			\end{tikzpicture} \\
+			  \textbf{Tim Thüring} \\[.4em]
+			\href{mailto:Tim.Thuering@ipvs.uni-stuttgart.de}{Tim.Thuering@ipvs.uni-stuttgart.de}
+    	\end{column}
+    	\begin{column}{0.25\textwidth}
+			\centering
+			\begin{tikzpicture}
+				\node[circle, minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/AlexanderVanCraen}};}] {};
+			\end{tikzpicture} \\
+			\textbf{Alexander Van Craen} \\[.4em]
+			\href{mailto:Alexander.Van-Craen@ipvs.uni-stuttgart.de}{Alexander.Van-Craen@ipvs.uni-stuttgart.de}
+		\end{column}
   %   	\begin{column}{0.3\textwidth}
   %   		\centering
 		% 	\begin{tikzpicture}
@@ -18,7 +26,7 @@
 		% 	\textbf{Marcel Breyer} \\[.4em]
 		% 	\href{mailto:Marcel.Breyer@ipvs.uni-stuttgart.de}{Marcel.Breyer@ipvs.uni-stuttgart.de}
   %   	\end{column}
-    	\begin{column}{0.3\textwidth}
+    	\begin{column}{0.25\textwidth}
     		\centering
 			\begin{tikzpicture}
 				\node[circle,minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/LinusBantel}};}] {};
@@ -29,15 +37,16 @@
  %    \end{columns}
 	% \vspace*{1.5em}
 	% \begin{columns}
-		\begin{column}{0.3\textwidth}
-			\centering
-			\begin{tikzpicture}
-				\node[circle,minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/AlexanderStrack}};}] {};
-			\end{tikzpicture} \\
-			\textbf{Alexander Strack} \\[.4em]
-			\href{mailto:Alexander.Strack@ipvs.uni-stuttgart.de}{Alexander.Strack@ipvs.uni-stuttgart.de}
-		\end{column}
-		\begin{column}{0.3\textwidth}
+		% \begin{column}{0.25\textwidth}
+		% 	\centering
+		% 	\begin{tikzpicture}
+		% 		\node[circle,minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/AlexanderStrack}};}] {};
+		% 	\end{tikzpicture} \\
+		% 	\textbf{Alexander Strack} \\[.4em]
+		% 	\href{mailto:Alexander.Strack@ipvs.uni-stuttgart.de}{Alexander.Strack@ipvs.uni-stuttgart.de}
+		% \end{column}
+
+		\begin{column}{0.25\textwidth}
 			\centering
 			\begin{tikzpicture}
 				\node[circle,minimum size=2cm, path picture={\node at (path picture bounding box.center){\includegraphics[height=2cm]{figures/speaker/DirkPflueger}};}] {};
@@ -96,10 +105,106 @@ Simulation of the collision between the Milky Way and the Andromeda Galaxy.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \begin{frame}
+% 	\frametitle{Target - Phase 3 \textcolor{red}{NEUE PO}}
+% 	\vspace*{-1em}
+% 	\begin{center}
+% Competition for two optimization targets:
+% 	\end{center}
+%     \vfill
+%   \begin{columns}
+%       \begin{column}{.5\textwidth}
+%         \includegraphics[width=\textwidth]{figures/speed.jpg}     
+%        \end{column}
+%       \begin{column}{.5\textwidth}
+%           \includegraphics[width=\textwidth]{figures/pile.jpg}
+%       \end{column}
+%   \end{columns}
+% \end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{frame}
+	\frametitle{Target - Phase 3: Push the limits! \textcolor{red}{NEUE PO}}
+	\vspace*{-1em}
+	\begin{center}
+Competition for two optimization targets:
+	\end{center}
+    \vfill
+ 
+    \definecolor{fast}{HTML}{E4572E}
+    \definecolor{big}{HTML}{2E86AB}
+    \definecolor{ink}{HTML}{2B2D42}
+ 
+    \noindent\resizebox{\linewidth}{!}{%
+    \begin{tikzpicture}
+ 
+      % --- center: an n-body system ------------------------------------
+      \coordinate (C) at (6.6,0);
+      \foreach \r in {0.7,1.1,1.5,1.85}{
+        \draw[ink!20, densely dotted] (C) circle (\r);
+      }
+      \shade[ball color=yellow!80!orange] (C) circle (0.25);
+      \foreach \r/\a/\s in {0.7/20/0.09,1.1/140/0.12,1.5/260/0.08,1.85/330/0.11,1.1/300/0.06,1.5/75/0.07}{
+        \shade[ball color=ink!50] ($(C)+(\a:\r)$) circle (\s);
+      }
+ 
+      % --- left goal: SPEED --------------------------------------------
+      \coordinate (L) at (0,0);
+      % stopwatch
+      \draw[line width=2pt, fast] (L) circle (1.05);
+      \fill[fast] ($(L)+(-0.12,1.05)$) rectangle ($(L)+(0.12,1.3)$);
+      \fill[fast] ($(L)+(-0.3,1.3)$) rectangle ($(L)+(0.3,1.42)$);
+      \foreach \t in {0,30,...,330}{
+        \draw[fast!70, line width=0.8pt] ($(L)+(\t:0.85)$) -- ($(L)+(\t:0.98)$);
+      }
+      \fill[fast!15] (L) -- ($(L)+(90:0.8)$) arc (90:-20:0.8) -- cycle;
+      \draw[line width=1.6pt, fast, -{Stealth[length=5pt]}] (L) -- ($(L)+(-20:0.75)$);
+      \fill[fast] (L) circle (2pt);
+      % speed streaks
+      \foreach \y/\l in {0.35/0.9,0/1.3,-0.35/0.7}{
+        \draw[fast!60, line width=1.2pt, line cap=round]
+          ($(L)+(1.25,\y)$) -- ++(\l,0);
+      }
+      \node[font=\bfseries\large, text=fast] at ($(L)+(0,-1.65)$) {as fast as possible};
+      \node[font=\small, text=ink!70] at ($(L)+(0,-2.1)$) {$t \;\longrightarrow\; \min$};
+ 
+      % --- right goal: SCALE -------------------------------------------
+      \coordinate (R) at (13.2,0);
+      % RAM chip
+      \draw[big, line width=1.6pt, rounded corners=3pt, fill=big!8]
+        ($(R)+(-1.25,-0.75)$) rectangle ($(R)+(1.25,0.75)$);
+      \foreach \x in {-1.0,-0.75,...,1.0}{
+        \fill[big] ($(R)+(\x-0.05,-0.75)$) rectangle ($(R)+(\x+0.05,-0.95)$);
+      }
+      % packed particles inside
+      \pgfmathsetseed{42}
+      \begin{scope}
+        \clip ($(R)+(-1.15,-0.65)$) rectangle ($(R)+(1.15,0.65)$);
+        \foreach \i in {1,...,320}{
+          \fill[big!60!ink, opacity=0.85]
+            ($(R)+(rand*1.15,rand*0.65)$) circle (0.6pt+rnd*0.8pt);
+        }
+      \end{scope}
+      \node[font=\bfseries, text=white, fill=big, rounded corners=2pt, inner sep=2pt]
+        at ($(R)+(0,1.0)$) {1\,GB};
+      \node[font=\bfseries\large, text=big] at ($(R)+(0,-1.65)$) {as many as possible};
+      \node[font=\small, text=ink!70] at ($(R)+(0,-2.1)$) {$N \;\longrightarrow\; \max$};
+ 
+    \end{tikzpicture}%
+    }
+    \vfill
+\end{frame}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}
   \frametitle{Learning Objectives}
   \begin{itemize}
-    \item Implementation of a non-trivial project in a small group.
+    \item Implementation of a non-trivial project in groups of three.
     \item Developing a sense for different algorithmic complexities.
     \item Practical application of tree data structures.
     \item Basic knowledge of the \texttt{C++} programming language
@@ -119,7 +224,12 @@ Simulation of the collision between the Milky Way and the Andromeda Galaxy.
 \pause
 \textit{\enquote{%
     Manchmal hat man sich schon etwas verloren gefühlt, z.B. hatte ich 0\% Plan wie man die BW Cloud benutzt. Hab mir dann mit ganz viel Hilfe von Google und YouTube eine eigene VM aufgesetzt (ca. 10h bis alles läuft, da ich keine Vorerfahrung hatte). Es waren oft Kleinigkeiten, wo einem oft nur Foreneinträge geholfen haben $\dots$%
-}}
+}}\\
+\vfill
+% \pause
+% \textit{\enquote{%
+%     Oh, das habe ich vergessen. Muss ich mich dafür an das Prüfungsamt richten?
+% }}
 
 \vfill
 %\pause
@@ -132,34 +242,78 @@ Simulation of the collision between the Milky Way and the Andromeda Galaxy.
 \begin{frame}
   \frametitle{Procedure}
   \vspace*{-1em}
-  \begin{itemize}
-    \item Multiple phases:
+  \footnotesize
+    \begin{columns}[t]
+      \begin{column}{.5\textwidth}
+      \centering
+        \textbf{Old PO}
           \begin{description}
             \item[Phase 0] Formation of groups of 3. \\
+            Setting up the software stack.\\
+            (Deadline: \textbf{\dateDeadlinePhaseZero})
+            \item[Phase 1] Familiarization with the n-body problem and implementation using the naive algorithm, including visualization. \\
+            (Deadline: \textbf{06.12.2026})
+            \item[Phase 2] Implementation of the tree-based Barnes-Hut algorithm, including evaluation and performance comparison with the naive algorithm. \\
+            (Deadline: \textbf{07.02.2027})
+            \item[Presentation] \SI{5}{\minute} final presentation per group. \\
+            (Date: \textbf{\dateFinal})
+          \end{description}
+          \end{column}
+      \begin{column}{.5\textwidth}
+      \centering
+      \textbf{New PO}
+      \begin{description}
+            \item[Phase 0] Formation of groups of 3. \\
+            Setting up the software stack.\\
             (Deadline: \textbf{\dateDeadlinePhaseZero})
             \item[Phase 1] Familiarization with the n-body problem and implementation using the naive algorithm, including visualization. \\
             (Deadline: \textbf{\dateDeadlinePhaseOne})
-            \item[Phase 2] Implementation of the tree-based Barnes-Hut algorithm, including evaluation and performance comparison with the naive algorithm. \\
+            \item[Phase 2] Implementation of the tree-based Barnes-Hut algorithm, performance comparison with the naive algorithm. \\
             (Deadline: \textbf{\dateDeadlinePhaseTwo})
-            \item[Presentation] \SI{5}{\minute} final presentation per group. \\
+            \item[Phase 3] Performance Competition \\
+            (Deadline: \textbf{\dateDeadlinePhaseThreeThree})
+            \item[Presentation] \SI{15}{\minute} final presentation per group. \\
             (Date: \textbf{\dateFinal})
-          \end{description}\pause
-    \item Acceptance by the end of each phase. \\
-          $\rightarrow$ Progress to the next phase only after successful acceptance of the current phase.
-    \item Additionally, there is a small competition to \link{\urlNextcloud}{determine the fastest simulation}. The winners will receive a small prize.
-  \end{itemize}
+          \end{description}
+    \end{column}
+  \end{columns}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{General Remarks}
+\redborder
+\begin{itemize}
+    \item Slides marked with a \textcolor{red}{red frame} (like this one) contain relevant information regarding the submission requirements
+    \pause
+    \item \textcolor{red}{Please read them carefully}
+    \pause
+    \item Contact us if something is unclear or you have any questions :)
+\end{itemize}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Phase 0}
+\begin{frame}[plain]
+  \centering\Huge Phase 0
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \begin{frame}
-  \frametitle{General - TIK GitHub}
+  \frametitle{Phase 0 Fundamentals - TIK GitHub}
   \begin{itemize}
     \item Mandatory use of the University's provided \link{https://github.tik.uni-stuttgart.de/}{GitHub instance} by TiK.
     \item Each student can log in with their \texttt{stXXXXXX} credentials.
     \item Create \textbf{one private} repository per submission group.
-    \item Add all group members and supervisors \footnote{\supervisorAc} to the repository.
-    \item Each repository \textbf{must} contain a \texttt{README} with all necessary information for compiling and running the code.
+    \item Add all group members and supervisors\footnote{\supervisorAc} to the repository.
+    \item Each repository \textbf{must} contain a \texttt{README} with all necessary information about your project
     \item \texttt{C++ + CMake} \link{https://github.com/SCTeaching-NBody/ProgrammingProject_Cpp_Template}{Repository Template}.
     % \item \texttt{Java + Maven} \link{https://github.com/SCTeaching-NBody/ProgrammingProject_Java_Template}{Repository Template}.
     % \url{}
@@ -169,27 +323,32 @@ Simulation of the collision between the Milky Way and the Andromeda Galaxy.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{frame}
-  \frametitle{General - bwCloud}
+\begin{frame}[fragile]
+  \frametitle{Phase 0 Fundamentals - bwCloud}
   \begin{itemize}
-    \item \link{https://www.bw-cloud.org/}{bwCloud} as the online VM hosting service of the state of Baden-Württemberg.
-    \item Register: \url{https://www.bw-cloud.org/de/erste_schritte\#step1}
-    \item Log in after registration: \url{https://portal.bw-cloud.org/auth/login/} (via \enquote{bwIDM via OpenID Connect} $\rightarrow$ regular st-account)
+    \item \link{https://bwcloud-os.de}{bwCloud} as the online VM hosting service of the state of Baden-Württemberg.
+    \item Register: \url{https://portal.bwcloud-os.de}
+    \item Log in via \enquote{bwIDM via OpenID Connect} $\rightarrow$ regular st-account
     \item Create an instance with the following configuration:
     \begin{itemize}
         \item Details: Assign a name
         \item Source: Ubuntu 24.04
-        \item Flavor: m1.tiny (1 VCPU, \SI{1}{\giga\byte} RAM)
-        \item Key Pair: Add your own public SSH key (Instructions for creating an SSH key on Linux or Windows: \url{https://docs.oracle.com/en/cloud/cloud-at-customer/occ-get-started/generate-ssh-key-pair.html})
+        \item Flavor: p1.nano (1 VCPU, \SI{1}{\giga\byte} RAM)
+        \item Key Pair: Add your own public SSH key. Generate a new one with \mintinline{sh}{ssh-keygen -t ed25519} (If one does not already exist).
     \end{itemize}
     \item Log in to the instance: \texttt{ssh ubuntu@IP\_address\_of\_the\_instance}
+    % \item bwCloud only supports IPv6, github only supports IPv4 $\Rightarrow$ you cannot work with git on the VM directly
+    \item You can mount the bwCloud directories locally on your PC: \\\tiny \begin{minted}{bash}
+    sshfs -o reconnect,ServerAliveInterval=15,ServerAliveCountMax=3,allow_other,default_permissions,idmap=user \
+    ubuntu@IP_address_of_the_instance:/home/ubuntu ~/bwCloud
+    \end{minted}
   \end{itemize}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{General - bwCloud: Installation of allowed software}
+  \frametitle{Phase 0 Fundamentals - bwCloud: Installation of allowed software}
     \begin{itemize}
         \item Update: \mintinline{bash}{sudo apt update && sudo apt upgrade} \vspace{.5em}
 
@@ -216,7 +375,7 @@ sudo apt install g++ cmake cmake-curses-gui
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{General - ParaView}
+  \frametitle{Phase 0 Fundamentals - ParaView}
   \vspace*{-1em}
 \begin{columns}[t]
   \hspace*{2em}
@@ -254,36 +413,45 @@ sudo apt install g++ cmake cmake-curses-gui
   \end{column}
 \end{columns}
 \end{frame}
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Submission Format}
+  \frametitle{Phase 0: Tasks}
+  \redborder
+  \textcolor{red}{\textbf{Deadline for all tasks:}} \textbf{\dateDeadlinePhaseZero} \\ 
+  
+  \textbf{Task 0.1: Group formation}
   \begin{itemize}
-    \item For each phase, \textbf{exactly} one \texttt{*.zip} or \texttt{*.tar.gz} file must be submitted in the \link{\urlIliasCourse}{ILIAS course}, containing the content corresponding to the respective phase.
-    \item Phase number followed by the last names of all group members, e.g., \texttt{Phase1\_LastName1\_LastName2\_LastName3.tar.gz}.
-    \item Each file must include the names of \textbf{all} contributors.
-    \item Submission must be compilable and executable from the command line under Linux, i.e., \textbf{no} IDE-specific build scripts!
+      \item Independent formation of groups of 3 members (e.g., through the \link{\urlIliasForumGroups}{ILIAS Forum}).
+      \item If you haven't found a group by the deadline, you must send us an email, and will be assigned to a group.
+      \item If you haven't found a group by the deadline and haven't contacted us, you will \textbf{not} be considered a participant in this course!
+      \item \textcolor{red}{Submission format:} As a \link{\urlIliasSubmissionPhaseZero}{first submission}, upload a text file with all group members (incl. matrikel number) and a group name for the competition in ILIAS \textbf{and} add all group members to the submission group.
+  \end{itemize}
+
+  \ \\
+  \textbf{Task 0.2: Setup of the software stack}
+  \begin{itemize}
+      \item Setup of the software stack: bwCloud, git, ssh, VSCode
+      \item \textcolor{red}{Submission format:} No submission
   \end{itemize}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{frame}[fragile]
-  \frametitle{Phase 0: Formation of groups}
-  \begin{itemize}
-      \item Independent formation of groups of 3 members (e.g., through the \link{\urlIliasForumGroups}{ILIAS Forum}).
-      \item As a \link{\urlIliasSubmissionPhaseZero}{first submission}, upload a text file with all group members and a group name for the competition in ILIAS \textbf{and} add all group members to the submission group.
-      \item Deadline: \textbf{\dateDeadlinePhaseZero}
-      \item If you haven't found a group by then, you must send us an email, and will be assigned to a group.
-      \item If you haven't found a group by the deadline and haven't contacted us, you will \textbf{not} be considered a participant in this course!
-  \end{itemize}
+
+\section{Phase 1}
+\begin{frame}[plain]
+  \centering\Huge Phase 1
 \end{frame}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile, c]
-  \frametitle{Phase 1}
+  \frametitle{Phase 1 Fundamentals}
   \begin{itemize}
-      \item Initial naive implementation of an n-body simulation including visualization.
+      \item Initial naive implementation of an n-body simulation, including visualization.
       \item Simulation of two colliding galaxies with $\num{4000}$ particles.
   \end{itemize}
   \vspace*{-0.5em}
@@ -310,7 +478,7 @@ sudo apt install g++ cmake cmake-curses-gui
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile, c]
-  \frametitle{Phase 1: Basic idea of n-body simulations}
+  \frametitle{Phase 1 Fundamentals -- Basic idea of n-body simulations}
   The n-body simulation aims to establish motion equations for each individual particle.
 
   \begin{center}
@@ -354,8 +522,10 @@ sudo apt install g++ cmake cmake-curses-gui
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+{
+\addtobeamertemplate{frametitle}{\vspace*{0.5em}}{\vspace*{0.5em}}
 \begin{frame}[fragile]
-  \frametitle{Phase 1.1: Naive implementation of an n-body simulation}
+  \frametitle{Phase 1 Fundamentals --  Naive implementation of an n-body simulation}
     Each particle $i$ with mass $m_i$ and position vector $\vec{r}_i$ experiences the force $\vec{a}_i$ from all other particles according to Newton's law of universal gravitation:
       \begin{equation*}
         \vec{a}_i = \sum\limits_{i \neq j} G m_j \frac{\vec{r}_j - \vec{r}_i}{(\norm{\vec{r}_j - \vec{r}_i}_2^2 + \epsilon^2)^\frac{3}{2}}
@@ -373,11 +543,12 @@ sudo apt install g++ cmake cmake-curses-gui
         \item Softening factor: $\epsilon = 0.1$ to avoid collisions between particles
       \end{itemize}
 \end{frame}
+}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.2: Energies in the system}
+  \frametitle{Phase 1 Fundamentals --  Energies in the system}
   \begin{itemize}
     \item Kinetic energy: $E_K = \sum\limits_{i}\frac{1}{2} m_i \norm{\vec{v}_i}_2^2$
     \item Potential energy: $E_P = -\sum\limits_{i < j} \frac{G m_i m_j}{\norm{\vec{r}_j - \vec{r}_i}_2}$
@@ -402,7 +573,7 @@ sudo apt install g++ cmake cmake-curses-gui
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.3: Leapfrog Method}
+  \frametitle{Phase 1 Fundamentals --  Leapfrog Method}
   The Leapfrog method, a second-order time integration method, combines two variants of the symplectic Euler method (SE) to move from time step $k$ to the next time step $k + 1$:
   \begin{equation*}
     \begin{split}
@@ -429,7 +600,7 @@ sudo apt install g++ cmake cmake-curses-gui
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.4: Complete Simulation}
+  \frametitle{Phase 1 Fundamentals -- Complete Simulation}
 \begin{algorithmcl}
     \begin{algorithmic}[1]
         \State{Adjust initial velocities: $\vec{u} = \dfrac{\sum_j m_j \vec{v}_j}{\sum_j m_j}$;\quad$\vec{v}_i = \vec{v}_i - \vec{u}$}
@@ -450,7 +621,7 @@ sudo apt install g++ cmake cmake-curses-gui
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.5: Reading the Simulation Data}
+  \frametitle{Phase 1 Fundamentals -- Reading the Simulation Data}
   \begin{itemize}
     \item Initial scenarios of different sizes are provided in \link{\urlIliasData}{ILIAS}: \\
         \begin{itemize}
@@ -473,7 +644,7 @@ id,mass,pos_x,pos_y,pos_z,vel_x,vel_y,vel_z
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.6: Visualization}
+  \frametitle{Phase 1 Fundamentals --  Visualization}
   Mandatory:
   \begin{itemize}
       \item Visualize the data using \link{https://www.paraview.org/}{ParaView}.
@@ -497,7 +668,7 @@ id,mass,pos_x,pos_y,pos_z,vel_x,vel_y,vel_z
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.6: Example of a \texttt{.vtp} file with 2 data points}
+  \frametitle{Phase 1 Fundamentals --  Example of a \texttt{.vtp} file with 2 data points}
   \setfontsize{5.3pt}
     \begin{minted}[bgcolor=lightgray!30,obeytabs=true,tabsize=2]{xml}
 <?xml version="1.0"?>
@@ -536,7 +707,7 @@ id,mass,pos_x,pos_y,pos_z,vel_x,vel_y,vel_z
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.6: Example of a \texttt{.pvd} file}
+  \frametitle{Phase 1 Fundamentals --  Example of a \texttt{.pvd} file}
   Note: \mintinline{xml}{timestep} does not correspond to the current time step number, but to the current simulation time!
   \vfill
   Example: Time step size $dt = 0.5$ and visualization step size $vs = 10$
@@ -553,11 +724,30 @@ id,mass,pos_x,pos_y,pos_z,vel_x,vel_y,vel_z
 </VTKFile>
   \end{minted}
 \end{frame}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.7: Running the Simulation}
+  \frametitle{Phase 1 -- Tasks}  
+  \redborder
+  \textcolor{red}{\textbf{Deadline for all tasks:}} \textbf{\dateDeadlinePhaseOne} \\ 
+  
+  \textbf{Task 1.1: Implementation of the naive algorithm}
+  \begin{itemize}
+    \item Implement the n-body simulation using the naive algorithm
+    \item Implement the visualization of your simulation using ParaView
+    \item \textcolor{red}{Requirements}: see next slides
+    \item \textcolor{red}{Submission format}: see next slides
+  \end{itemize}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{frame}[fragile]
+\redborder
+  \frametitle{Phase 1 Requirements for Task 1.1 --  Running the Simulation}
 
 The simulation must be executable from the command line with the following parameters, which can be read in any order:
 % \begin{center}
@@ -575,11 +765,11 @@ Simulate every \num{2.5} years up to \num{100} years (40 time steps), with visua
 \end{center}
 
 \begin{description}
-  \item[\texttt{--file}] the simulation file to be used
-  \item[\texttt{--dt}] the time step size $\Delta t$ in years
-  \item[\texttt{--t\_end}] the end time step in years
-  \item[\texttt{--vs}] the visualization step size \\
-  (example above: visualize every 5th or 10th time step)
+  \item[\texttt{-{}-file}] the simulation file to be used (\textbf{relative path})
+  \item[\texttt{-{}-dt}] the time step size $\Delta t$ in years
+  \item[\texttt{-{}-t\_end}] the end time step in years
+  \item[\texttt{-{}-vs}] the visualization step size (example above: visualize every 5th or 10th time step)
+  \item[\texttt{-{}-out}] overrides your default output path (\textbf{relative path}, if not specified, the default path should be used)
 \end{description}
 \vfill
 %For \texttt{C++}, replace \mintinline{text}{java -jar simulate.jar} with \mintinline{text}{./simulate}.
@@ -588,7 +778,8 @@ Simulate every \num{2.5} years up to \num{100} years (40 time steps), with visua
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 1.8: Validation of the Simulation}
+  \frametitle{Phase 1 Requirements for Task 1.1 --  Validation of the Simulation}
+  \redborder
     \begin{itemize}
         \item In \link{\urlIliasData}{ILIAS}, there is a \texttt{50\_ground\_truth.csv} file with the simulation result of the $\num{50}$ particle test case.
         \item Result can be reproduced with:\\
@@ -596,15 +787,19 @@ Simulate every \num{2.5} years up to \num{100} years (40 time steps), with visua
         %or\\
         \mintinline{text}{./simulate --file 50.csv --dt 100 --t_end 1000000}
         \item \textbf{Caution:} Due to floating-point inaccuracies, the results should not be tested for equality, but checked if they are sufficiently close (number of decimal places in the \texttt{.csv} file, etc.).
+        \vfill
+        % \item Use our validation program in advance!
+        \item \textcolor{red}{If you submit a program that produces obviously wrong results, you will not be able to continue the course with Phase 2!}
     \end{itemize}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile, label={phase1_anforderungen}]
-  \frametitle{Phase 1: Requirements}
+  \frametitle{Phase 1 Requirements for Task 1.1 -- Runtime}\label{phase1:req}
+  \redborder
   \vspace{.5em}
-  The following simulation must not take longer than $\SI{60}{\minute}$ on the bwCloud:
+  The following simulation must not take longer than $\SI{30}{\minute}$ on the bwCloud:
   \begin{center}
     \setfontsize{10.3pt}
     %\mintinline{text}{java -jar simulate.jar --file 4000.csv --dt 300 --t_end 6000000 --vs 200} \\[.75em]
@@ -618,29 +813,76 @@ Simulate every \num{2.5} years up to \num{100} years (40 time steps), with visua
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{frame}[fragile]
-  \frametitle{Phase 1: Submission - \dateDeadlinePhaseOne}
-  \vspace*{-1em}
-  \begin{itemize}
-      \item Submit via \link{\urlIliasSubmissionPhaseOne}{ILIAS}.
-      \item Animation of the 3D simulation (\num{20}-\SI{30}{\second}; e.g., \link{https://trac.ffmpeg.org/wiki/How\%20to\%20speed\%20up\%20/\%20slow\%20down\%20a\%20video}{ffmpeg}) and image of the final time step created in ParaView, including an energy plot (simulation from the previous slide).
-      \item A \texttt{.csv} file with the final state of the simulation.
-      \item Do \textbf{not} submit the \texttt{.pvd} and \texttt{.vtp} files!
-      \item Include a file \texttt{submission.sh} with the following content (replace placeholders): \vspace*{.5em}
-      \begin{minted}{bash}
-#!/bin/sh
-git clone ${REPOSITORY_URL} ${GROUP_NAME}
-cd ${GROUP_NAME} || exit
-git checkout ${COMMIT_HASH}
-      \end{minted}
-
-      The \texttt{\$\{REPOSITORY\_URL\}} sould be the \texttt{ssh} link and \textbf{not} the \texttt{https} link! 
-      The commit must contain the code to be evaluated, as well as a \texttt{README} describing how to compile and run the code.
-  \end{itemize}
+\begin{frame}[fragile, label={submission_structure}]
+\redborder
+    \frametitle{Phase 1 Submission Format -- Structure}
+    ILIAS submission structure:
+    \begin{itemize}
+        \item \textcolor{red}{\textbf{EVERY SUBMISSION HAS TO BE STRUCTURED AS FOLLOWS}}
+        \begin{minted}[breaklines=true]{bash}
+            LastName1_LastName2_LastName3
+            |--submission.sh
+            |--all the other phase-specific content
+        \end{minted}
+        \item \textbf{This directory is zipped  \textcolor{red}{and only this .zip} is uploaded to ILIAS}
+        \item \textbf{If you use \texttt{unzip your\_zip.zip} on linux, the above structure must be preserved!}
+    \end{itemize}
+    \vspace{2em}
+    GitHub repository structure:
+    \begin{itemize}
+        \item The project root must contain the \texttt{structure.yaml}
+        \item Set the paths inside accordingly, to indicate where your program stores its output!
+        \item Also adapt it, if you change the repository structure
+    \end{itemize}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{frame}[fragile]\frametitle{Phase 1 Submission Format -- submission.sh}
+\redborder
+          \begin{minted}{bash}
+#!/bin/sh
+git clone REPOSITORY_SSH_URL GROUP_NAME
+cd GROUP_NAME || exit
+git checkout COMMIT_HASH
+      \end{minted}
+      \begin{itemize}
+          \item Replace the capital-lettered parts with your specific information
+          \item Make the script executable with \verb|chmod +x submission.sh|
+          \item Test your script and check that the URL and Commit Hash are correct!
+      \end{itemize}
+\end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+{
+\addtobeamertemplate{frametitle}{\vspace*{0.5em}}{\vspace*{0.5em}}
+\begin{frame}[fragile, label={phase1_submission_content}]
+\redborder
+  \frametitle{Phase 1 Submission Format -- specific submission content for Task 1.1}% - \dateDeadlinePhaseOne}
+  \textbf{In addition to the submission.sh, your submission must contain the following:}
+  \begin{itemize}
+      \item Animation of the 3D ParaView simulation (\num{20}-\SI{30}{\second}; e.g., \link{https://trac.ffmpeg.org/wiki/How\%20to\%20speed\%20up\%20/\%20slow\%20down\%20a\%20video}{ffmpeg})
+      \item Image of the final time step created in ParaView, including an energy plot (simulation from Slide \ref{phase1:req}).
+      \item \textcolor{red}{\textbf{Compare your image and energy plot with Slide \ref{phase1:req}!}}
+      \item A \texttt{.csv} file with the final state of the simulation.
+      \item Do \textbf{not} submit the \texttt{.pvd} and \texttt{.vtp} files!
+  \end{itemize}
+  \vspace*{1cm}
+  \begin{center}
+        Submit via \link{\urlIliasSubmissionPhaseOne}{ILIAS}.
+  \end{center}
+\end{frame}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Phase 2}
+\begin{frame}[plain]
+  \centering\Huge Phase 2
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
@@ -675,10 +917,10 @@ git checkout ${COMMIT_HASH}
   \end{tikzpicture}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+%\iffalse
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 2.1: Barnes-Hut}
+  \frametitle{Phase 2 Fundamentals -- Barnes-Hut}
   Summary of merging particles into pseudo-particles if they are far enough apart to reduce the number of force calculations.
     \vfill
   \begin{center}
@@ -722,10 +964,9 @@ git checkout ${COMMIT_HASH}
   (DOI: \url{https://doi.org/10.1038/324446a0})}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Theory: Barnes-Hut - Example: Quadtree}
+  \frametitle{Phase 2 Barnes-Hut Fundamentals -- Example: Quadtree}
   \begin{tikzpicture}
     \begin{scope}[scale=0.9]
         % Quadtree grid
@@ -850,7 +1091,7 @@ git checkout ${COMMIT_HASH}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 2.3: Barnes-Hut - Nodes}
+  \frametitle{Phase 2 Barnes-Hut Fundamentals --  Nodes}
   Each tree node of the octree (extension of the quadtree for $3$-dimensional space) must store the following values:
   \begin{itemize}
       \item Edge length of the octree octant
@@ -865,7 +1106,7 @@ git checkout ${COMMIT_HASH}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-  \frametitle{Phase 2.4: Barnes-Hut - Updating Accelerations $\vec{a}_i$}
+  \frametitle{Phase 2 Barnes-Hut Fundamentals  -- Updating Accelerations $\vec{a}_i$}
   \begin{algorithmcl}
     \begin{algorithmic}[1]
         \Procedure{UpdateAcceleration}{\texttt{Particle}, \texttt{Node}}
@@ -888,8 +1129,34 @@ git checkout ${COMMIT_HASH}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-    \frametitle{Phase 2.5: Running the Simulation}
+  \frametitle{Phase 2 -- Tasks}  
+  \redborder
+  \textcolor{red}{\textbf{Deadline for all tasks:}} \textbf{\dateDeadlinePhaseTwo} \\ 
+  
+  \textbf{Task 2.1: Implementation of the Barnes-Hut algorithm}
+  \begin{itemize}
+    \item Implement the n-body simulation using the Barnes-Hut algorithm
+    \item Use the existing visualization of your simulation using ParaView
+    \item \textcolor{red}{Requirements and Details}: see next slides
+    \item \textcolor{red}{Submission format}: submission.sh + specific files for task 2.1 (Follow the structure of Slide \ref{submission_structure})
+  \end{itemize}
 
+  \textbf{Task 2.2: Performance Analysis of the Barnes-Hut algorithm}
+  \begin{itemize}
+    \item Produce a scaling plot that compares the Barnes-Hut algorithm with the naive algorithm. (Details: see next slides)
+    \item Produce an error plot that compares the error and runtime of the Barnes-Hut algorithm for different $\theta$ values
+    \item Explain and justify your observations for both plots
+    \item \textcolor{red}{Requirements and Details}: see next slides
+    \item \textcolor{red}{Submission format}: PDF with two plots and justifications
+  \end{itemize}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{frame}[fragile]
+\redborder
+    \frametitle{Phase 2 Requirements for Task 2.1 -- Running the Simulation}
     The simulation must be executable from the command line as follows:
 %     \begin{minted}[breaklines=true]{text}
 % java -jar simulate.jar --file data.csv --dt 2.0 --t_end 100.0 --vs 5 --algorithm_type 1 --theta 1.5
@@ -899,13 +1166,14 @@ git checkout ${COMMIT_HASH}
     \end{minted}
     
     \begin{description}[labelwidth=\widthof{\bfseries \texttt{--theta}}]
-        \item[\texttt{--file}] the simulation file to be used
-        \item[\texttt{--dt}] the time step size $\Delta t$ in years
-        \item[\texttt{--t\_end}] the end time step in years
-        \item[\texttt{--vs}] the visualization step size
-        \item[\texttt{--algorithm\_type}] the algorithm to be used \\
+        \item[\texttt{-{}-file}] the simulation file to be used (\textbf{relative path})
+        \item[\texttt{-{}-dt}] the time step size $\Delta t$ in years
+        \item[\texttt{-{}-t\_end}] the end time step in years
+        \item[\texttt{-{}-vs}] the visualization step size
+        \item[\texttt{-{}-algorithm\_type}] the algorithm to be used \\
         (0: naive brute-force algorithm; 1: Barnes-Hut algorithm)
-        \item[\texttt{--theta}] the threshold in the Barnes-Hut algorithm
+        \item[\texttt{-{}-theta}] the threshold in the Barnes-Hut algorithm
+        \item[\texttt{-{}-out}] overrides your default output path (\textbf{relative path}, if not specified, the default path should be used)
     \end{description}
     \vfill
     %For \texttt{C++}, replace \mintinline{text}{java -jar simulate.jar} with \mintinline{text}{./simulate}.
@@ -914,48 +1182,9 @@ git checkout ${COMMIT_HASH}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-    \frametitle{Phase 2.6: Performance Analysis}
-    \begin{itemize}
-    \item A scaling plot (double logarithmic axis scaling; $x$-axis: number of particles, $y$-axis: runtime) with varying number of particles for the naive algorithm and Barnes-Hut.
-    \item Landau complexity estimation ($\mathcal{O}$ notation) of your own code based on the scaling plot.
-    \item A plot that compares different $\theta$ values in the Barnes-Hut algorithm ($x$-axis) with their runtime ($y_1$-axis) and error (sum of Euclidean distances compared to the naive approach) ($y_2$-axis).
-    \item Explanations with \textbf{justifications} for both plots!
-    \item \textbf{Note:} Come up with suitable scenarios for both plots.
-    \end{itemize}
-    % https://thesis.library.caltech.edu/6291/ (page 83)
-\end{frame}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% @helium: /import/www.ipvs/IPVS/SC/cgi-bin/n-body
-%
-\begin{frame}[fragile]
-    \frametitle{Phase 2.6: Performance Analysis - Dataset Generation}
-
-    Datasets with $\num{2}$ to $\num{200000}$ particles can be generated using a \mintinline{bash}{wget} or \mintinline{bash}{curl} call (exemplary with $\num{200}$ particles):
-
-    {
-        \setfontsize{7.7pt}
-        \begin{minted}[breaklines=true]{bash}
-wget --user ${USERNAME} --ask-password "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-body/generate.php/?num_particles=200" -O data.csv
-        \end{minted}
-        \vspace*{-2em}
-        \begin{minted}[breaklines=true]{bash}
-curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-body/generate.php/?num_particles=200" -o data.csv
-        \end{minted}
-    }
-
-    Your username corresponds to the group name from Phase 0, and you will receive the randomly generated password from us after passing Phase 1.
-    % https://www.redim.de/blog/passwortschutz-mit-htaccess-einrichten
-\end{frame}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{frame}[fragile]
-    \frametitle{Phase 2: Requirements}
-    
-    The following simulations must not take longer than $\SI{60}{\minute}$ on the bwCloud:
-    \vspace*{-.5em}
+\redborder
+    \frametitle{Phase 2 Requirements for Task 2.1 -- Runtime\vspace{-0.5em}}\label{phase2:req}
+    The following simulations must not take longer than $\SI{30}{\minute}$ on the bwCloud:
     \begin{center}
     \setfontsize{7pt}
 %     \begin{minted}{bash}
@@ -977,23 +1206,208 @@ curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-b
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \begin{frame}[fragile]
-    \frametitle{Phase 2: Submission - \dateDeadlinePhaseTwo}
-    \begin{itemize}
-        \item Submission via \link{\urlIliasSubmissionPhaseTwo}{ILIAS}.
-        \item Animations of the 3D simulations (each \num{20}-\SI{30}{\second}; e.g., \link{https://trac.ffmpeg.org/wiki/How\%20to\%20speed\%20up\%20/\%20slow\%20down\%20a\%20video}{ffmpeg}) and images of the final time steps created in ParaView, including the respective energy plot (simulations from previous slide).
-        \item \texttt{.csv} files with the final states of the simulations.
-        \item Do \textbf{not} submit the \texttt{.pvd} and \texttt{.vtp} files!
-        \item A file \texttt{submission.sh} with the same content as in \hyperref[phase1_anforderungen]{Phase 1} with the \textbf{adjusted} commit hash.
-        \item Double logarithmic scaling plot \textbf{including justification} of the Landau complexities.
-        \item Plot of the runtime behavior and accuracy of the Barnes-Hut algorithm with different $\theta$ values \textbf{including justification} of the behavior.
-    \end{itemize}
+  \frametitle{Phase 2 Requirements for Task 2.1 -- specific submission content}% - \dateDeadlinePhaseOne}
+  \redborder
+  \textbf{In addition to the submission.sh, please submit the following files using the structure from Slide \ref{submission_structure}}.
+  \begin{itemize}
+      \item Animations of the 3D ParaView simulations (each \num{20}-\SI{30}{\second}; e.g., \link{https://trac.ffmpeg.org/wiki/How\%20to\%20speed\%20up\%20/\%20slow\%20down\%20a\%20video}{ffmpeg})
+      \item Images of the final time step created in ParaView, including energy plots (simulations from Slide \ref{phase2:req}).
+      \item \textcolor{red}{\textbf{Compare your Dubinsky dataset image and energy plot with the one on Slide \ref{phase2:req}}}
+      \item \textcolor{red}{If you submit a program that produces obviously wrong results, you will not be able to continue the course with Phase 3!}
+      \item A \texttt{.csv} file with the final states of the simulations.
+      \item Do \textbf{not} submit the \texttt{.pvd} and \texttt{.vtp} files!
+  \end{itemize}
+  \vspace*{1cm}
+  \begin{center}
+        Submit via \link{\urlIliasSubmissionPhaseTwo}{ILIAS}.
+  \end{center}
 \end{frame}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}[fragile]
-    \frametitle{Conclusion}
+\redborder
+    \frametitle{Phase 2 Requirements for Task 2.2 -- Performance Analysis}
+    \textbf{Plot 1: Scaling Plot}
+    \begin{itemize}
+        \item A scaling plot (double logarithmic axis scaling; $x$-axis: number of particles, $y$-axis: runtime) with varying number of particles for the naive algorithm and Barnes-Hut.
+        \item Landau complexity estimation ($\mathcal{O}$ notation) of your own code based on the scaling plot.
+    \end{itemize}
+    \textbf{Plot 2: $\boldsymbol{\theta}$-Analysis}
+    \begin{itemize}
+    \item A plot that compares different $\theta$ values in the Barnes-Hut algorithm ($x$-axis) with their runtime ($y_1$-axis) and error (avg of Euclidean distances compared to the naive approach (Eq \ref{eq:sumsquaredist})) ($y_2$-axis).
+    \item Explanations with \textbf{justifications} for both plots!
+        \end{itemize} 
+   \textbf{Note:} Come up with suitable scenarios for both plots. \\
+   \textbf{2nd Note:} Think about how easy it is to understand your plot, revise if necessary! \\ \\
+   Submit both plots with explanations and justifications as a PDF alongside the additional files for Task 2.1
+    \begin{equation}
+\text{error} = \frac{1}{n}\sum_{i=1}^{n} \left\| \mathbf{r}_i - \mathbf{\tilde{r}}_i \right\|_2\label{eq:sumsquaredist}
+    \end{equation}
+    % https://thesis.library.caltech.edu/6291/ (page 83)
+\end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% @helium: /import/www.ipvs/IPVS/SC/cgi-bin/n-body
+%
+\begin{frame}[fragile]
+    \frametitle{Phase 2 Details for Task 2.2 -- Dataset Generation}
+
+    Datasets with $\num{2}$ to $\num{5000000}$ particles can be generated using a \mintinline{bash}{wget} or \mintinline{bash}{curl} call (exemplary with $\num{200}$ particles):
+
+    {
+        \setfontsize{7.7pt}
+        \begin{minted}[breaklines=true]{bash}
+wget --user ${USERNAME} --ask-password "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-body/generate.php/?num_particles=200" -O data.csv
+        \end{minted}
+        \vspace*{-2em}
+        \begin{minted}[breaklines=true]{bash}
+curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-body/generate.php/?num_particles=200" -o data.csv
+        \end{minted}
+    }
+
+    Your username corresponds to the group name from Phase 0, and you will receive the randomly generated password from us after passing Phase 1.
+    % https://www.redim.de/blog/passwortschutz-mit-htaccess-einrichten
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \fi
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+\section{Phase 3}
+\begin{frame}[plain]
+  \centering\Huge Phase 3 \textcolor{red}{New PO Only}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{frame}[fragile]
+  \frametitle{Phase 3 -- Competition}
+
+  \begin{columns}[t]
+    \begin{column}{0.48\textwidth}
+      \textbf{Optimization Goal 1: Runtime}
+      \begin{itemize}
+        \item Who can get the fastest simulation?
+        \item Data Layouts?
+        \item Vectorization?
+        \item ...
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Optimization Goal 2: Memory}
+      \begin{itemize}
+        \item Who can simulate the most particles given the bwCloud memory limitations
+        \item Recomputation instead of storage?
+        \item Runtime does not matter here!
+        \item ...
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{1em}
+\centering
+You can develop two separate applications: one that is optimized for runtime, and one that is optimized for memory consumption!
+
+\vspace{2em}
+\centering
+For runtime optimizations, the \textbf{20000-body dataset} is the evaluation basis.
+\end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+\begin{frame}[fragile]
+    \frametitle{Phase 3 Competition -- Tasks}
+    \redborder
+    \textbf{Task 3A: Repeat three times -- once for each subphase}
+    \begin{itemize}
+        \item Three subphases: Phase 3.1, 3.2, and 3.3:
+                \begin{enumerate}
+            \item \textcolor{red}{Deadline Phase 3.1:} \dateDeadlinePhaseThreeOne
+            \item \textcolor{red}{Deadline Phase 3.2:} \dateDeadlinePhaseThreeTwo
+            \item \textcolor{red}{Deadline Phase 3.3:} \dateDeadlinePhaseThreeThree
+            \end{enumerate}
+        \item For each subphase, develop \textbf{at least one} runtime optimization and \textbf{at least one} memory optimization.
+        \item \textcolor{red}{Keep track of your individual optimization stages} (git branches, tags, etc.)
+        \item Enter your runtime (20000-body dataset) and particle number for each subphase in the following table: {\setfontsize{9pt}\url{\urlNextcloud}} \\
+        \item Real simulation without tricks (e.g., outputting pre-calculated time steps is \textbf{not} allowed)!
+        \item We have a script that automatically runs your code and verifies your runtimes/particle numbers. Stick to the submission script template and the command-line arguments from these slides.
+    \item \textcolor{red}{\textbf{Submission format}}: only submission.sh + enter your numbers into the table 
+    \item If you have two separate programs, keep them on separate branches and submit a submission\_rt.sh and submission\_mem.sh
+    \end{itemize}
+\end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}[fragile]
+    \frametitle{Phase 3 Competition -- Tasks \vspace{-1em}}
+    \redborder
+
+    \textbf{Task 3B: Performance Analysis} \textcolor{red}{Deadline is end of Phase 3.3:} \dateDeadlinePhaseThreeThree \\
+    \begin{itemize}
+        \item \textbf{    Describe all your optimizations:}
+    \begin{itemize}
+        \item What optimizations have you performed, and why do they result in lower runtime/memory consumption?
+    \end{itemize}
+
+    \item \textbf{Analyze the results of your optimizations:}
+    \begin{itemize}
+    \item x-axis: particle number, y-axis: runtime
+   \item One scaling plot showing the scaling of your different runtime optimizations:
+    \begin{itemize}
+        \item One curve for optimization 1, the next one for optimization 1 + 2, ...
+    \end{itemize}
+    \item One scaling plot showing the scaling of your different memory optimizations:
+    \begin{itemize}
+        \item One curve for optimization 1, the next one for optimization 1 + 2, ...
+        \item Drive the particle count as high as possible for your most optimized application version
+        \item Curves of the less optimized versions will just stop earlier.
+        \item Also include your most runtime-optimized application version as a reference.
+    \end{itemize}
+    \end{itemize}
+    \item Explanations \textbf{and} justifications for all plots!
+    \item \textcolor{red}{Submission Format} PDF submitted alongside submission.sh for Task 3A in phase 3.3 in ILIAS.
+    \end{itemize}
+
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Final Presentations}
+\begin{frame}[plain]
+  \centering\Huge Final Presentations
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}[fragile]
+    \frametitle{Final Presentations}
+    \redborder
+\begin{columns}[t]
+    \begin{column}{.5\textwidth}
+    \centering
+    \textbf{\textcolor{red}{Old PO}}
     \begin{itemize}
     \item Presentation max. $\SI{5}{\minute}$ per group.
     \item One slide with challenges you encountered.
@@ -1002,24 +1416,33 @@ curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-b
     \item Explanation of the plots, for example, based on your own code.
     \item Each group member must be able to answer questions about their own code!
     \end{itemize}
-\end{frame}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{frame}[fragile]
-    \frametitle{Competition - Who is the Fastest?}
+    \end{column}
+    \begin{column}{.5\textwidth}
+    \centering
+    \textbf{\textcolor{red}{New PO}}
     \begin{itemize}
-        \item Runtimes for the submissions of both phases.
-        \item Enter your current runtimes (in seconds) in a table: \\
-        Table: {\setfontsize{9pt}\url{\urlNextcloud}} \\
-        Password: \texttt{\passwordNextcloud}
-        \item Runtimes do not have to be entered only at the end but can be updated.
-        \item The runtimes will be verified by us at the end.
-        \item Real simulation without tricks (e.g., outputting pre-calculated time steps is \textbf{not} allowed)!
-        \item The fastest group will receive a small prize.
+    \item Presentation $\approx\SI{15}{\minute}$ per group.
+    \item One slide with challenges you encountered.
+    \item Performance Evaluation Plots (From Phase 3)
+    \item Slides about specific code optimizations you did
+    \item Slides must also be uploaded to \link{\urlIliasSubmissionFinal}{ILIAS}.
+    \item Explanation of the plots, for example, based on your own code.
+    \item Each group member must be able to answer questions about the code!
     \end{itemize}
+        \end{column}
+\end{columns}
 \end{frame}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\section{Wrap-Up}
+\begin{frame}[plain]
+  \centering\Huge Wrap-Up
+\end{frame}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1027,8 +1450,8 @@ curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-b
     \frametitle{General Recommendations - 1}
     \begin{itemize}
     \item Your simulation should have a progress indicator (e.g., console output every \SI{10}{\percent} of the simulation).
-    \item Use an IDE (Visual Studio Code, CLion, Eclipse, etc.) and its features such as profilers, debuggers, auto-formatting, linters, etc.
-    \item Use an automated build system like CMake.% or Maven.
+    \item Use an IDE (Visual Studio Code, CLion, etc.) and its features such as profilers, debuggers, auto-formatting, linters, etc.
+    \item Use CMake with our predefined \verb|CMakeLists.txt|
     \item Document your code (for us \textbf{and} for yourself!) using tools like \link{https://doxygen.nl/}{Doxygen}.%/\link{https://www.oracle.com/java/technologies/javase/javadoc-tool.html}{JavaDoc}.
     \item Make the installation, usage of your program, and verification of the requirements as easy as possible for the user.
     \item Test your program on the target system, the bwCloud (it must be runnable on Linux (keyword: paths: \mintinline{text}{/} vs \mintinline{text}{\})!).
@@ -1041,8 +1464,6 @@ curl --user ${USERNAME} "https://ipvs.informatik.uni-stuttgart.de/SC/cgi-bin/n-b
 \begin{frame}[fragile]
     \frametitle{General Recommendations - 2}
     \begin{itemize}
-    \item %If you are using \texttt{C++}: 
-    Objects allocated with \mintinline{c++}{new} are \textbf{not} automatically released (better: use \mintinline{c++}{std::unique_ptr/std::shared_ptr} if necessary)!
     \item %If you are using \texttt{C++} 
     Be sure to set the necessary optimization flags (and to document them for us)!
     % \item If you are using Java, avoid \enquote{boxed types} as much as possible:\\
@@ -1080,15 +1501,38 @@ time ./simulate --file data.csv --dt 10 --t_end 100 --vs 2
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{frame}
   \frametitle{Important Dates}
-  \begin{description}
+  \begin{columns}[t]
+      \begin{column}{.5\textwidth}
+      \centering
+      \textbf{\textcolor{red}{Old PO}}
+          \begin{description}
     \item[\dateKickoffPhaseOne] Kick-off
     \item[\dateDeadlinePhaseZero] Group formation deadline
+    \item[\dateTroubleshootingAndCppTutorial] Troubleshooting and C++ Tutorial
+    \item[\dateKickoffPhaseTwo] Kick-off Phase 2
+    \item[06.12.2026] Phase 1 deadline
+    \item[07.02.2027] Phase 2 deadline
+    \item[\dateFinal] Final presentations% (possibly multiple dates)
+  \end{description}
+      \end{column}
+      \begin{column}{.5\textwidth}
+      \centering
+      \textbf{\textcolor{red}{New PO}}
+          \begin{description}
+    \item[\dateKickoffPhaseOne] Kick-off
+    \item[\dateDeadlinePhaseZero] Group formation deadline
+    \item[\dateTroubleshootingAndCppTutorial] Troubleshooting and C++ Tutorial
     \item[\dateKickoffPhaseTwo] Kick-off Phase 2
     \item[\dateDeadlinePhaseOne] Phase 1 deadline
     \item[\dateDeadlinePhaseTwo] Phase 2 deadline
+    \item[\dateDeadlinePhaseThreeOne] Phase 3.1 deadline
+    \item[\dateDeadlinePhaseThreeTwo] Phase 3.2 deadline
+    \item[\dateDeadlinePhaseThreeThree] Phase 3.3 deadline
     \item[\dateFinal] Final presentations% (possibly multiple dates)
   \end{description}
-  \vspace{1cm}
+      \end{column}
+  \end{columns}
+  
   \pause
   \DisplayRightArrow\quad Don't forget to register in \link{https://campus.uni-stuttgart.de}{C@MPUS}!
 \end{frame}

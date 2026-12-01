@@ -84,3 +84,14 @@
 \usepackage{csquotes}
 
 \newcommand{\link}[2]{\href{#1}{#2\,\textsuperscript{\color{gray}\tiny\faIcon{external-link-alt}}}}
+
+
+
+% red frame for task slides
+\newcommand{\redborder}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    \draw[red, line width=4pt]
+      ([xshift=1pt, yshift=1pt]current page.south west) rectangle
+      ([xshift=-1pt, yshift=-1pt]current page.north east);
+  \end{tikzpicture}%
+}
